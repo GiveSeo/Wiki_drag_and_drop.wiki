@@ -6,7 +6,8 @@
 바퀴 속도가 -100 이라면, 뒤쪽 방향으로 100의 속도로 회전합니다.  
 한번 바퀴 속도를 설정하면, 다시 바퀴 속도를 설정하기 전까지 해당 속도로 햄스터 S가 이동합니다.
 
-![](./images/햄스터S/wheel_speed_set.png)
+![](https://github.com/user-attachments/assets/61cadedb-40dd-4d83-8606-a2665c4d0d03)
+
 
 ### 드롭다운 옵션 및 입력값
 | 이름 | 구분 | 설명 | 범위 / 종류 |  
@@ -45,7 +46,7 @@ __('HamsterS*0:wheel.speed.right').d = __getSpeed('HamsterS*0', 50)
 기다리기를 체크하면, 이동이 완료될 때까지 기다립니다.  
 단, 기다리기를 체크한 경우에는 async 함수 내에서만 사용할 수 있습니다.
 
-![](./images/햄스터S/move_distance.png)
+![](https://github.com/user-attachments/assets/ee7ca894-fa71-4ae0-b458-d0ce6239b8e5)
 
 ### 드롭다운 옵션 및 입력값
 | 이름 | 구분 | 설명 | 범위 / 종류 |  
@@ -79,7 +80,8 @@ __('HamsterS*0:wheel.move').d = __getDistance('HamsterS*0', 1000, 'mm')  # (robo
 기다리기를 체크하면, 이동이 완료될 때까지 기다립니다.  
 단, 기다리기를 체크한 경우에는 async 함수 내에서만 사용할 수 있습니다.  
   
-![](./images/햄스터S/move_time.png)
+![](https://github.com/user-attachments/assets/eefc6840-4a63-45ba-839e-32f3b6431096)
+
 
 ### 드롭다운 옵션 및 입력값
 | 이름 | 구분 | 설명 | 범위 / 종류 |  
@@ -112,7 +114,7 @@ __stopAfterDelay('HamsterS*0', 5, False)  # (robot, time, wait_w)
 기다리기를 체크하면, 이동이 완료될 때까지 기다립니다.  
 단, 기다리기를 체크한 경우에는 async 함수 내에서만 사용할 수 있습니다.  
   
-![](./images/햄스터S/turn_in_place.png)
+![](https://github.com/user-attachments/assets/459bc694-001b-4b3e-b127-5b9b05d948c3)
 
 ### 드롭다운 옵션 및 입력값
 | 이름 | 구분 | 설명 | 범위 / 종류 |  
@@ -143,7 +145,8 @@ __turn_degree_right('HamsterS*0', 270, False)  # (robot, degree, wait_w)
 현재의 바퀴 속도에 입력한 속도를 더한 값이 새로운 바퀴 속도가 됩니다.  
 새롭게 설정된 바퀴 속도의 범위는 -100 ~ 100으로 설정됩니다.
 
-![](./images/햄스터S/wheel_speed_change.png)
+![](https://github.com/user-attachments/assets/617f64dc-772b-459e-9785-8fdf0394669c)
+
 
 ### 드롭다운 옵션 및 입력값
 | 이름 | 구분 | 설명 | 범위 / 종류 |  
@@ -196,8 +199,9 @@ __('HamsterS*0:wheel.speed.right').d = __('HamsterS*0:wheel.speed.right').d + __
 햄스터 S의 이동을 멈춥니다.  
 햄스터 S의 양쪽 바퀴 속도가 모두 0으로 초기화됩니다.
 
-![](./images/햄스터S/movement_stop.png)
+![](https://github.com/user-attachments/assets/85a24bfe-4c5e-479c-a4fd-3d6bf3d4d990)
  
+
 ### 자바스크립트 코드
 ```javascript
 __stopMove('HamsterS*0');
@@ -211,8 +215,9 @@ __stopMove('HamsterS*0')
 ## 바퀴가 움직이는 중인가?
 햄스터 S의 바퀴가 움직이고 있는지 아닌지 여부를 **참(1) / 거짓(0)** (으)로 반환합니다.
 
-![](./images/햄스터S/wheel_moving_check.png)
+![](https://github.com/user-attachments/assets/1aed96fd-1809-4d2d-b65a-d3e227170872)
  
+
 ### 자바스크립트 코드
 ```javascript
 $('HamsterS*0:wheel.moving').d
@@ -228,7 +233,7 @@ __('HamsterS*0:wheel.moving').d
 기다리기를 체크하면, 이동이 완료될 때까지 기다립니다.  
 단, 기다리기를 체크한 경우에는 async 함수 내에서만 사용할 수 있습니다.  
   
-![](./images/햄스터S/board_move.png)
+![](https://github.com/user-attachments/assets/be46ad58-7a85-42f2-9dac-1fa7614f9274)
 
 
 ### 자바스크립트 코드
@@ -254,7 +259,8 @@ __grid_move_forward('HamsterS*0', False) # (robot, wait_w)
 기다리기를 체크하면, 이동이 완료될 때까지 기다립니다.  
 단, 기다리기를 체크한 경우에는 async 함수 내에서만 사용할 수 있습니다.  
   
-![](./images/햄스터S/board_turn.png)
+![](https://github.com/user-attachments/assets/f5b2d91f-3ea1-4552-8776-1229f4cf96d0)
+
 
 ### 드롭다운 옵션 및 입력값
 | 이름 | 구분 | 설명 | 범위 / 종류 |  
@@ -298,7 +304,7 @@ __grid_turn_right('HamsterS*0', False) # (robot, wait_w)
 단, 기다리기를 체크한 경우에는 async 함수 내에서만 사용할 수 있습니다.  
 
 
-![](./images/햄스터S/pivot_pen.png)
+![](https://github.com/user-attachments/assets/eca3533f-e751-4a5d-9841-176b5bfafc08)
 
 
 ### 드롭다운 옵션 및 입력값
@@ -370,7 +376,7 @@ __pivot('HamsterS*0', 'right wheel', 'backward', 90, False) # (robot, pivot, dir
 단, 기다리기를 체크한 경우에는 async 함수 내에서만 사용할 수 있습니다.  
 
 
-![](./images/햄스터S/pivot_circle_pen.png)
+![](https://github.com/user-attachments/assets/75870fcc-92c1-4fa6-9915-094aa58affdf)
 
 
 ### 드롭다운 옵션 및 입력값
@@ -442,7 +448,7 @@ await __pivot_circle('HamsterS*0', 'right pen', 'right backward', __getDistance(
 햄스터 S가 바닥 센서를 이용하여 특정한 선을 따라갑니다.
 
 
-![](./images/햄스터S/line_follow.png)
+![](https://github.com/user-attachments/assets/40ec6db2-46f2-4ba7-8317-44a8e8263b5e)
 
 
 ### 드롭다운 옵션 및 입력값
@@ -477,7 +483,7 @@ __('HamsterS*0:wheel.trace.mode').d = 10 # 가운데 바닥 센서로 흰색 선
 단, 기다리기를 체크한 경우에는 async 함수 내에서만 사용할 수 있습니다.  
 
 
-![](./images/햄스터S/line_follow_until.png)
+![](https://github.com/user-attachments/assets/18abed99-d96e-4776-ab15-b52850b1f586)
 
 
 ### 드롭다운 옵션 및 입력값
@@ -522,7 +528,7 @@ __('HamsterS*0:wheel.trace.mode').d = 14 # 유턴 한 뒤에 흰색 선을 따�
 속도의 범위는 1 ~ 10 입니다.
 
 
-![](./images/햄스터S/line_follow_speed_set.png)
+![](https://github.com/user-attachments/assets/ba4073a0-b922-46fb-8134-0ed65b086a75)
 
 
 ### 드롭다운 옵션 및 입력값
@@ -544,7 +550,7 @@ __('HamsterS*0:wheel.trace.speed').d = 1 # 선 따라가기 속도 1로 설정�
 변화량의 범위는 1 ~ 10 입니다.
 
 
-![](./images/햄스터S/line_follow_gain_set.png)
+![](https://github.com/user-attachments/assets/430c5d52-beab-4be8-a252-9f7f59ef1f1c)
 
 
 ### 드롭다운 옵션 및 입력값
@@ -565,7 +571,7 @@ __('HamsterS*0:wheel.trace.gain').d = 5 # 선 따라가기 방향 변화량 5로
 햄스터 S의 선 따라가기 기능을 종료합니다.
 
 
-![](./images/햄스터S/line_follow_stop.png)
+![](https://github.com/user-attachments/assets/6e8f8405-1efd-4d59-81a0-58b6a1dcbcb4)
 
 
 ### 자바스크립트 코드
@@ -584,7 +590,7 @@ __('HamsterS*0:wheel.trace.mode').d = 0 # 선 따라가기 멈추기
 왼쪽, 오른쪽 또는 양쪽의 색을 설정할 수 있습니다.
 
 
-![](./images/햄스터S/led_color_rgb.png)
+![](https://github.com/user-attachments/assets/26ae2a4b-d052-49f2-bcf1-53ec4b4ac3ae)
 
 
 ### 드롭다운 옵션 및 입력값
@@ -621,7 +627,7 @@ __('HamsterS*0:led.right').d = [0, 0, 255]
 ## LED 색 색상 카테고리 블록들로 설정하기
 색상 카테고리에 있는 블록들로 햄스터 S의 LED 색을 설정합니다.  
 왼쪽, 오른쪽 또는 양쪽의 색을 설정할 수 있습니다.
-![](./images/햄스터S/led_color_category.png)
+![](https://github.com/user-attachments/assets/e7ce75aa-5f94-4f26-b9ce-4f23c37cff55)
 
 
 ### 드롭다운 옵션 및 입력값
@@ -659,7 +665,7 @@ __('HamsterS*0:led.right').d = __randomColor()
 ## LED 색 색상 지정 RGB만큼 변경하기
 지정한 R,G,B 값만큼  햄스터 S의 LED 색을 변경합니다.  
 왼쪽, 오른쪽 또는 양쪽의 색을 설정할 수 있습니다.
-![](./images/햄스터S/led_color_change_rgb.png)
+![](https://github.com/user-attachments/assets/07afdb1c-0b2e-4eb7-9358-4bce2c6c5047)
 
 
 ### 드롭다운 옵션 및 입력값
@@ -700,7 +706,8 @@ __('HamsterS*0:led.right').d = [__('HamsterS*0:led.right').d[0] + -50, __('Hamst
 햄스터 S의 LED 색을 없앱니다.  
 왼쪽, 오른쪽 또는 양쪽의 LED를 끌 수 있습니다.
 
-![](./images/햄스터S/led_off.png)
+![](https://github.com/user-attachments/assets/b0b93ba3-2cc1-4e96-a891-9fd24962539b)
+
 
 ### 드롭다운 옵션 및 입력값
 | 이름 | 구분 | 설명 | 범위 / 종류 |  
@@ -737,7 +744,9 @@ __('HamsterS*0:led.right').d = [0, 0, 0]
 지정된 주파수로 햄스터 S의 버저음을 설정합니다.  
 주파수의 범위는 10hz ~ 4200hz 입니다.
 
-![](./images/햄스터S/buzzer_sound_set.png)
+![](https://github.com/user-attachments/assets/8ef963c0-5736-4a54-8518-3c1b57f8dc28)
+
+
 
 ### 드롭다운 옵션 및 입력값
 | 이름 | 구분 | 설명 | 범위 / 종류 |  
@@ -759,7 +768,8 @@ __('HamsterS*0:sound.buzz').d = 4200
 ## 음계 연주하기
 햄스터 S가 지정된 음계를 재생합니다.
 
-![](./images/햄스터S/buzzer_note_play.png)
+![](https://github.com/user-attachments/assets/aa4a548c-a6b6-40d4-8967-e5906603e712)
+
 
 ### 드롭다운 옵션 및 입력값
 | 이름 | 구분 | 설명 | 범위 / 종류 |  
@@ -803,6 +813,7 @@ __('HamsterS*0:sound.note').d = 87
 단, 기다리기를 체크한 경우에는 async 함수 내에서만 사용할 수 있습니다.  
 
 ![](./images/햄스터S/sound_clip_play.png)
+
 
 ### 드롭다운 옵션 및 입력값
 | 이름 | 구분 | 설명 | 범위 / 종류 |  
