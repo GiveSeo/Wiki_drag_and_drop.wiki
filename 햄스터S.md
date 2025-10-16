@@ -812,7 +812,7 @@ __('HamsterS*0:sound.note').d = 87
 기다리기를 체크하면, 재생이 완료될 때까지 기다립니다.  
 단, 기다리기를 체크한 경우에는 async 함수 내에서만 사용할 수 있습니다.  
 
-![](./images/햄스터S/sound_clip_play.png)
+![](https://github.com/user-attachments/assets/6a168f1b-2ee7-4720-a400-c00a5e20a36b)
 
 
 ### 드롭다운 옵션 및 입력값
@@ -844,7 +844,7 @@ __('HamsterS*0:sound.clip').d = 53
 ## 소리 끄기
 햄스터 S의 소리를 끕니다.
 
-![](./images/햄스터S/buzzer_off.png)
+![](https://github.com/user-attachments/assets/38a570e4-f9b2-4645-81c9-b2e67d8b88a1)
 
 ### 자바스크립트 코드
 ```javascript
@@ -861,7 +861,7 @@ __stopSound('HamsterS*0')
 ## 소리가 재생 중인가?
 햄스터 S의 소리가 재생중인지 아닌지 여부를 **참(1) / 거짓(0)** (으)로 반환합니다.
 
-![](./images/햄스터S/sound_playing_check.png)
+![](https://github.com/user-attachments/assets/63bb3360-a1c5-4642-a4e7-404181f2ef18)
 
 ### 자바스크립트 코드
 ```javascript
@@ -879,7 +879,7 @@ __('HamsterS*0:sound.playing').d
 ## 바퀴 속도 값
 햄스터 S의 지정한 바퀴 속도 값을 가져옵니다.
 
-![](./images/햄스터S/wheel_speed_value.png)
+![](https://github.com/user-attachments/assets/3c402e19-42df-4763-a990-e1a9929494fb)
 
 
 ### 드롭다운 옵션 및 입력값
@@ -908,7 +908,7 @@ __getSpeedInput('HamsterS*0', __('HamsterS*0:wheel.speed.right').d)
 ## 근접 센서 값
 햄스터 S의 지정한 근접 센서 값을 가져옵니다.
 
-![](./images/햄스터S/proximity_sensor_value.png)
+![](https://github.com/user-attachments/assets/1943d54a-53ca-4172-ae59-6c30983c0ab2)
 
 
 ### 드롭다운 옵션 및 입력값
@@ -937,7 +937,7 @@ __('HamsterS*0:proximity.right').d
 ## 바닥 센서 값
 햄스터 S의 지정한 바닥 센서 값을 가져옵니다.
 
-![](./images/햄스터S/floor_sensor_value.png)
+![](https://github.com/user-attachments/assets/56fcbb33-b00b-439d-9b5a-6fd003310157)
 
 
 ### 드롭다운 옵션 및 입력값
@@ -966,7 +966,7 @@ __('HamsterS*0:floor.right').d
 햄스터 S의 특정 축의 중력 가속도 값을 가져옵니다.
 
 
-![](./images/햄스터S/acceleration_value.png)
+![](https://github.com/user-attachments/assets/5afb3a34-ea36-455b-bb9d-d6880a4dc564)
 
 
 ### 드롭다운 옵션 및 입력값
@@ -1002,7 +1002,7 @@ __('HamsterS*0:acceleration.z').d
 ## 밝기 센서 값
 햄스터 S의 밝기 센서 값을 가져옵니다.
 
-![](./images/햄스터S/light_sensor_value.png)
+![](https://github.com/user-attachments/assets/d7291f6d-452f-4324-bff1-ed181423728f)
 
 ### 자바스크립트 코드
 ```javascript
@@ -1020,7 +1020,7 @@ __('HamsterS*0:light').d
 햄스터 S의 온도 센서 값을 가져옵니다.
 
 
-![](./images/햄스터S/temperature_sensor_value.png)
+![](https://github.com/user-attachments/assets/1887d32c-c3e2-4a64-b261-c655f79bf149)
 
 
 ### 드롭다운 옵션 및 입력값
@@ -1050,7 +1050,8 @@ __getTemperature(__('HamsterS*0:temperature').d, '°F')
 ## 신호 세기 값
 햄스터 S의 신호 세기 값을 가져옵니다.
 
-![](./images/햄스터S/signal_strength_value.png)
+![](https://github.com/user-attachments/assets/74d2f2ae-b10f-4770-802a-01ec99f4e2be)
+
 
 ### 자바스크립트 코드
 ```javascript
@@ -1067,7 +1068,8 @@ __('HamsterS*0:signal_strength').d
 ## 배터리 충전 상태 값
 햄스터 S의 배터리 충전 상태 값을 가져옵니다.
 
-![](./images/햄스터S/battery_state_value.png)
+![](https://github.com/user-attachments/assets/589b2d49-4034-4440-a305-7cdb77e1d4cf)
+
 
 ### 자바스크립트 코드
 ```javascript
@@ -1084,7 +1086,7 @@ __('HamsterS*0:battery.level').d
 ## 상태 변경 여부
 햄스터 S의 상태 변경 여부를 **참(1) / 거짓(0)** (으)로 반환합니다.
 
-![](./images/햄스터S/state_changed_check.png)
+![](https://github.com/user-attachments/assets/fdf53ac4-aef5-4f77-a114-f36612d7ff8f)
 
 
 ### 드롭다운 옵션 및 입력값
@@ -1150,7 +1152,8 @@ __('HamsterS*0:acceleration.tap').e
 햄스터 S 입출력 포트의 입력 모드를 설정합니다.  
 A포트, B포트 또는 A와 B 포트의 입력 모드를 설정할 수 있습니다.
 
-![](./images/햄스터S/io_input_mode_set.png)
+![](https://github.com/user-attachments/assets/0a0d1dbe-c2d9-434f-9496-29e0602bffd8)
+
 
 ### 드롭다운 옵션 및 입력값
 | 이름 | 구분 | 설명 | 범위 / 종류 |  
@@ -1224,7 +1227,7 @@ __('HamsterS*0:io.b.mode').d = 10
 A포트, B포트 또는 A와 B 포트의 입력 모드를 설정할 수 있습니다.
 
 
-![](./images/햄스터S/io_output_value_set.png)
+![](https://github.com/user-attachments/assets/c7cd277c-b08e-4ddd-b863-997b3a060810)
 
 
 ### 드롭다운 옵션 및 입력값
@@ -1264,7 +1267,7 @@ __('HamsterS*0:io.b.out').d = 100
 새롭게 설정된 포트 출력값 범위는 0 ~ 180으로 설정됩니다.  
 A포트, B포트 또는 A와 B 포트의 입력 모드를 설정할 수 있습니다.
 
-![](./images/햄스터S/io_output_value_change.png)
+![](https://github.com/user-attachments/assets/4d898564-88c6-4c20-b318-b7eebbc2b365)
 
 
 ### 드롭다운 옵션 및 입력값
@@ -1303,7 +1306,7 @@ __('HamsterS*0:io.b.out').d = __('HamsterS*0:io.b.out').d + 30
 햄스터 S의 집게를 열거나 닫습니다.
 
 
-![](./images/햄스터S/toggle_gripper.png)
+![](https://github.com/user-attachments/assets/a929ee44-d10d-46bc-a2a0-f7a298d5af5e)
 
 
 ### 드롭다운 옵션 및 입력값
@@ -1333,7 +1336,7 @@ __('HamsterS*0:io.gripper').d = 2
 각도의 범위는 0 ~ 255 입니다.
 
 
-![](./images/햄스터S/shooter_angle_set.png)
+![](https://github.com/user-attachments/assets/e94c8a35-e13e-47c7-8ffd-bab45f2a87d0)
 
 
 ### 드롭다운 옵션 및 입력값
@@ -1362,7 +1365,7 @@ __('HamsterS*0:io.shooter').d = 0
 햄스터 S의 입출력 포트 입력 값을 가져옵니다.
 
 
-![](./images/햄스터S/io_input_value.png)
+![](https://github.com/user-attachments/assets/49226c62-3bb9-4408-9e90-817190e9c4ec)
 
 
 ### 드롭다운 옵션 및 입력값
