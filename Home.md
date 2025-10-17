@@ -50,6 +50,14 @@
 
 ---
 
+전체 Wiki를 PDF로 다운로드할 수 있습니다:
+
+- [📥 PDF 다운로드 (Raw)](https://github.com/GiveSeo/Wiki_drag_and_drop/raw/master/Wiki_전체.pdf)
+- [👁️ GitHub에서 보기](https://github.com/GiveSeo/Wiki_drag_and_drop/blob/master/Wiki_전체.pdf)
+
+
+---
+
 ## 📘 PDF 다운로드
 
 전체 Wiki를 PDF로 다운로드할 수 있습니다:
