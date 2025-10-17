@@ -17,5 +17,5 @@
 
 전체 Wiki를 PDF로 다운로드할 수 있습니다:
 
-- [PDF 다운로드 (Raw)](https://raw.githubusercontent.com/GiveSeo/Wiki_drag_and_drop/master/Wiki_전체.pdf)
-- [GitHub에서 보기](https://github.com/GiveSeo/Wiki_drag_and_drop/blob/master/Wiki_전체.pdf)
+- [PDF 다운로드 (Raw)](https://raw.githubusercontent.com/GiveSeo/Wiki_drag_and_drop/master/WIKI_ALL.pdf)
+- [GitHub에서 보기](https://github.com/GiveSeo/Wiki_drag_and_drop/blob/master/WIKI_ALL.pdf)
