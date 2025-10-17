@@ -11,3 +11,10 @@
 - [변수](변수)
 - [함수](함수)
 - [기타](기타)
+
+## 📘 PDF 다운로드
+
+전체 Wiki를 PDF로 다운로드할 수 있습니다 (코드 블록 5pt, 본문 기본 크기):
+
+- [ PDF 다운로드 (Raw)](https://github.com/GiveSeo/Wiki_drag_and_drop/raw/master/Wiki_전체.pdf)
+- [ GitHub에서 보기](https://github.com/GiveSeo/Wiki_drag_and_drop/blob/master/Wiki_전체.pdf)
