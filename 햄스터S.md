@@ -627,6 +627,8 @@ __('HamsterS*0:led.right').d = [0, 0, 255]
 ## LED 색 색상 카테고리 블록들로 설정하기
 색상 카테고리에 있는 블록들로 햄스터 S의 LED 색을 설정합니다.  
 왼쪽, 오른쪽 또는 양쪽의 색을 설정할 수 있습니다.
+
+
 ![](https://github.com/user-attachments/assets/e7ce75aa-5f94-4f26-b9ce-4f23c37cff55)
 
 
