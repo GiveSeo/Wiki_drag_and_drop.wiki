@@ -665,6 +665,8 @@ __('HamsterS*0:led.right').d = __randomColor()
 ## LED 색 색상 지정 RGB만큼 변경하기
 지정한 R,G,B 값만큼  햄스터 S의 LED 색을 변경합니다.  
 왼쪽, 오른쪽 또는 양쪽의 색을 설정할 수 있습니다.
+
+
 ![](https://github.com/user-attachments/assets/07afdb1c-0b2e-4eb7-9358-4bce2c6c5047)
 
 
